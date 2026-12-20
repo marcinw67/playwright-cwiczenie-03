@@ -41,3 +41,4 @@ Import `database.sql` tworzy bazę `playwright_learning` i tabele `users`, `regi
 Aplikację uruchamiaj z katalogu `htdocs`. Jej kopię umieść w katalogu `website` projektu PyCharm, a testy w katalogu `tests`. Po każdej poprawce otrzymanej od prowadzącego i po przejściu odpowiedniego testu skopiuj zaktualizowane pliki z `htdocs` do `website`, a następnie wykonaj commit i push.
 
 Aplikacja jest lokalnym materiałem dydaktycznym. Nie udostępniaj jej publicznie i nie używaj prawdziwych danych osobowych.
+# Strona-testowa
